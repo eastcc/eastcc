@@ -1,17 +1,16 @@
 <h1 align="center">eastcc</h1>
-<p align="center"><strong>Embedded systems</strong> &nbsp; / &nbsp; Real-time operating systems</p>
-<p align="center"><a href="https://github.com/eastcc?tab=repositories">Repositories</a> &nbsp; · &nbsp; <a href="https://github.com/eastcc?tab=stars">Stars</a></p>
+<p align="center"><strong>AI Research</strong> &nbsp; · &nbsp; Deep Learning &nbsp; · &nbsp; Large Language Models</p>
 
-### What I’m exploring
+## Research interests
 
-How does a real-time operating system run on different microcontrollers? I’m interested in where hardware-specific code ends and reusable system components begin.
+I’m interested in how neural networks learn to generalize and how we can tell when a language model has learned a pattern it can apply to new problems.
 
-### Reading the source
+### Questions I’m exploring
 
-[**TencentOS-tiny**](https://github.com/eastcc/TencentOS-tiny) · Fork of [wuzhl2018/TencentOS-tiny](https://github.com/wuzhl2018/TencentOS-tiny)
+- **Deep learning** — Which features does a neural network rely on when the data changes?
+- **LLM reasoning** — Can a model solve the same problem when the wording changes or irrelevant details are added?
+- **Evaluation** — How much do results vary across prompts, datasets, and random seeds?
 
-| Source | What to look for |
-| :--- | :--- |
-| [`board/`](https://github.com/eastcc/TencentOS-tiny/tree/master/board) | How individual development boards are configured |
-| [`arch/`](https://github.com/eastcc/TencentOS-tiny/tree/master/arch) | What changes across processor architectures |
-| [`components/`](https://github.com/eastcc/TencentOS-tiny/tree/master/components) | Which features can be reused across boards |
+---
+
+<p align="center"><a href="https://github.com/eastcc?tab=repositories">Repositories</a> &nbsp; · &nbsp; <a href="https://github.com/eastcc?tab=stars">Starred projects</a></p>
